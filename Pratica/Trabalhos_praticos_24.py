@@ -4,11 +4,11 @@ from random import random
 
 seed(8331)
 
-def z(lista):
-    resultado = ''
-    for numero in lista:
-        resultado = resultado + '[' + format(numero, '07.3f') + ']'
-    return resultado
+def z(list):
+    text = ''
+    for number in list:
+        text = text + f'[{number:07.3f}]'
+    return text
 
 numbers_list = [0.1, 1.5, 15, 101.00001, 99.9]
 result = z(numbers_list)
