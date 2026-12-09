@@ -13,11 +13,11 @@ The repository serves as a record of my progress, allowing me to keep track of t
 
 | Status | Assignments |
 |:---|:---:|
-| ✅ Completed | 26 |
-| ⏳ Remaining | 4 |
+| ✅ Completed | 29 |
+| ⏳ Remaining | 1 |
 | 📚 Total | 30 |
 
-**Completion: 26/30
+**Completion: 29/30
 
 ## 🎯 Goals
 
